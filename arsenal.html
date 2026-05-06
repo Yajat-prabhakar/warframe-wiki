@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arsenal | Orokin Archives</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Exo+2:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="container header-inner">
+        <div class="brand">Orokin Archives <span>WF</span></div>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="warframes.html">Warframes</a>
+          <a class="active" href="arsenal.html">Arsenal</a>
+          <a href="market.html">Market</a>
+        </nav>
+        <div class="header-actions">
+          <button class="menu-toggle" data-menu-toggle>Menu</button>
+        </div>
+      </div>
+      <div class="container mobile-nav" data-mobile-nav>
+        <a href="index.html">Home</a>
+        <a href="warframes.html">Warframes</a>
+        <a class="active" href="arsenal.html">Arsenal</a>
+        <a href="market.html">Market</a>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 3.5rem 0 4rem;">
+      <div class="section-title">
+        <h2>Arsenal Loadouts</h2>
+        <span>Foundry-ready</span>
+      </div>
+
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-bottom: 2.5rem;">
+        <div class="panel">
+          <strong class="card-title">Primary</strong>
+          <p>Precision rifles & beam weapons tuned for void runs.</p>
+          <div class="pill-row">
+            <span class="pill">Amprex</span>
+            <span class="pill">Rubico</span>
+            <span class="pill">Phenmor</span>
+          </div>
+        </div>
+        <div class="panel">
+          <strong class="card-title">Secondary</strong>
+          <p>Sidearms and launchers synced with arcane mods.</p>
+          <div class="pill-row">
+            <span class="pill">Laetum</span>
+            <span class="pill">Kuva Nukor</span>
+            <span class="pill">Sporelacer</span>
+          </div>
+        </div>
+        <div class="panel">
+          <strong class="card-title">Melee</strong>
+          <p>Blades curated for exalted synergy and combo flow.</p>
+          <div class="pill-row">
+            <span class="pill">Nikana</span>
+            <span class="pill">Glaive</span>
+            <span class="pill">Zaw</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title">
+        <h2>Loadout Blueprints</h2>
+        <span>Arcane tuning</span>
+      </div>
+
+      <div class="grid">
+        <article class="card weapon-card">
+          <img
+            src="https://wiki.warframe.com/images/RubicoPrime.png?d10e7"
+            alt="Rubico Prime"
+            onerror="this.classList.add('img-fallback')"
+          />
+          <div class="card-body">
+            <div class="card-title">Rubico Prime</div>
+            <p>Long-range precision tuned for Eidolon hunts.</p>
+            <div class="pill-row">
+              <span class="pill">Sniper</span>
+              <span class="pill">Crit</span>
+            </div>
+          </div>
+        </article>
+        <article class="card weapon-card">
+          <img
+            src="https://wiki.warframe.com/images/KuvaNukor.png?73f99"
+            alt="Kuva Nukor"
+            onerror="this.classList.add('img-fallback')"
+          />
+          <div class="card-body">
+            <div class="card-title">Kuva Nukor</div>
+            <p>Highly-optimized Nukor that chains microwaves across targets.</p>
+            <div class="pill-row">
+              <span class="pill">Secondary</span>
+              <span class="pill">Radiation</span>
+            </div>
+          </div>
+        </article>
+        <article class="card weapon-card">
+          <img
+            src="https://wiki.warframe.com/images/NikanaPrime.png?5dadf"
+            alt="Nikana Prime"
+            onerror="this.classList.add('img-fallback')"
+          />
+          <div class="card-body">
+            <div class="card-title">Nikana Prime</div>
+            <p>Prime katana forged with lost Orokin techniques.</p>
+            <div class="pill-row">
+              <span class="pill">Melee</span>
+              <span class="pill">Prime</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <div class="container" style="display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;">
+        <div>Orokin Archives. Fan UI inspired by Warframe.</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="warframes.html">Warframes</a>
+          <a href="market.html">Market</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

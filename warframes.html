@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warframes | Orokin Archives</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Exo+2:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="container header-inner">
+        <div class="brand">Orokin Archives <span>WF</span></div>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a class="active" href="warframes.html">Warframes</a>
+          <a href="arsenal.html">Arsenal</a>
+          <a href="market.html">Market</a>
+        </nav>
+        <div class="header-actions">
+          <button class="menu-toggle" data-menu-toggle>Menu</button>
+        </div>
+      </div>
+      <div class="container mobile-nav" data-mobile-nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="warframes.html">Warframes</a>
+        <a href="arsenal.html">Arsenal</a>
+        <a href="market.html">Market</a>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 3.5rem 0 4rem;">
+      <div class="section-title">
+        <h2>Warframe Roster</h2>
+        <span>Codex verified</span>
+      </div>
+
+      <div class="panel">
+        <strong class="card-title">Search the roster</strong>
+        <p>Filter by style and silhouette while the archives update.</p>
+        <input class="search" data-search placeholder="Search warframes..." />
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="melee">Melee</button>
+          <button class="filter-btn" data-filter="caster">Caster</button>
+          <button class="filter-btn" data-filter="tank">Tank</button>
+          <button class="filter-btn" data-filter="stealth">Stealth</button>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top: 2rem;" data-warframe-grid></div>
+    </main>
+
+    <div class="panel drawer" data-drawer>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <strong class="card-title" data-drawer-title>Archive Detail</strong>
+        <button class="icon-btn" data-drawer-close>Close</button>
+      </div>
+      <p style="margin-top: 1rem; color: var(--muted);" data-drawer-desc></p>
+      <div style="margin-top: 1.2rem; display: grid; gap: 0.4rem;" data-drawer-stats></div>
+      <div style="margin-top: 1.2rem; display: grid; gap: 0.6rem;" data-drawer-abilities></div>
+    </div>
+
+    <footer class="app-footer">
+      <div class="container" style="display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;">
+        <div>Orokin Archives. Fan UI inspired by Warframe.</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="arsenal.html">Arsenal</a>
+          <a href="market.html">Market</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

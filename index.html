@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orokin Archives | Warframe</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Exo+2:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="container header-inner">
+        <div class="brand">Orokin Archives <span>WF</span></div>
+        <nav class="nav">
+          <a class="active" href="index.html">Home</a>
+          <a href="warframes.html">Warframes</a>
+          <a href="arsenal.html">Arsenal</a>
+          <a href="market.html">Market</a>
+        </nav>
+        <div class="header-actions">
+          <button class="menu-toggle" data-menu-toggle>Menu</button>
+        </div>
+      </div>
+      <div class="container mobile-nav" data-mobile-nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="warframes.html">Warframes</a>
+        <a href="arsenal.html">Arsenal</a>
+        <a href="market.html">Market</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div>
+          <h1>Enter the Orokin Archives</h1>
+          <p>
+            A ceremonial interface for Tenno intelligence. Track Warframes,
+            weapons, and relics in a living codex styled for the Orokin era.
+          </p>
+          <div class="pill-row" style="margin-bottom: 1.4rem;">
+            <span class="pill">Live alerts</span>
+            <span class="pill">Void relics</span>
+            <span class="pill">Prime vault</span>
+          </div>
+          <div style="display: flex; gap: 0.9rem; flex-wrap: wrap;">
+            <a class="btn" href="warframes.html">Explore Warframes</a>
+            <a class="btn secondary" href="market.html">Visit Market</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <span class="tag">Featured</span>
+          <!-- Use YouTube embed iframe for external videos -->
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/ANEVlCEpRaA"
+              title="Warframe hero artwork"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              width="525"
+              height="350"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-title">
+          <h2>Active Operatives</h2>
+          <span>Weekly rotation</span>
+        </div>
+        <div class="grid">
+          <article class="card warframe-card">
+            <img
+              src="https://wiki.warframe.com/images/Excalibur_Thumb.png?97103"
+              alt="Excalibur"
+              onerror="this.classList.add('img-fallback')"
+            />
+            <div class="card-body">
+              <div class="card-title">Excalibur</div>
+              <p>Precision blade specialist. Balanced offense and mobility.</p>
+              <div class="pill-row">
+                <span class="pill">Melee</span>
+                <span class="pill">Starter</span>
+              </div>
+            </div>
+          </article>
+          <article class="card warframe-card">
+            <img
+              src="https://wiki.warframe.com/images/Mag_Thumb.png"
+              alt="Mag"
+              onerror="this.classList.add('img-fallback')"
+            />
+            <div class="card-body">
+              <div class="card-title">Mag</div>
+              <p>Magnetic control for crowd disruption and armor collapse.</p>
+              <div class="pill-row">
+                <span class="pill">Caster</span>
+                <span class="pill">Control</span>
+              </div>
+            </div>
+          </article>
+          <article class="card warframe-card">
+            <img
+              src="https://wiki.warframe.com/images/Volt_Thumb.png"
+              alt="Volt"
+              onerror="this.classList.add('img-fallback')"
+            />
+            <div class="card-body">
+              <div class="card-title">Volt</div>
+              <p>Lightning-fast assault with electric burst shields.</p>
+              <div class="pill-row">
+                <span class="pill">Speed</span>
+                <span class="pill">Electric</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-title">
+          <h2>Mission Intelligence</h2>
+          <span>Fissure focus</span>
+        </div>
+        <div class="grid">
+          <div class="panel">
+            <h3 class="card-title">Void Storms</h3>
+            <p>Priority fissures detected in the Veil Proxima sectors.</p>
+            <div class="pill-row">
+              <span class="pill">Railjack</span>
+              <span class="pill">Requiem</span>
+            </div>
+          </div>
+          <div class="panel">
+            <h3 class="card-title">Archon Hunts</h3>
+            <p>Weekly Archon revealed. Prepare the arsenal lineup.</p>
+            <div class="pill-row">
+              <span class="pill">Weekly</span>
+              <span class="pill">Endgame</span>
+            </div>
+          </div>
+          <div class="panel">
+            <h3 class="card-title">Orokin Derelicts</h3>
+            <p>Vault cycles shifting. Expect Corrupted surge.</p>
+            <div class="pill-row">
+              <span class="pill">Vaults</span>
+              <span class="pill">Secrets</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div class="container" style="display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;">
+        <div>Orokin Archives. Fan UI inspired by Warframe.</div>
+        <div class="footer-links">
+          <a href="https://www.warframe.com/en">Official Site</a>
+          <a href="warframes.html">Warframes</a>
+          <a href="market.html">Market</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Market | Orokin Archives</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Exo+2:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="container header-inner">
+        <div class="brand">Orokin Archives <span>WF</span></div>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="warframes.html">Warframes</a>
+          <a href="arsenal.html">Arsenal</a>
+          <a class="active" href="market.html">Market</a>
+        </nav>
+        <div class="header-actions">
+          <button class="menu-toggle" data-menu-toggle>Menu</button>
+        </div>
+      </div>
+      <div class="container mobile-nav" data-mobile-nav>
+        <a href="index.html">Home</a>
+        <a href="warframes.html">Warframes</a>
+        <a href="arsenal.html">Arsenal</a>
+        <a class="active" href="market.html">Market</a>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 3.5rem 0 4rem;">
+      <div class="section-title">
+        <h2>Market Relay</h2>
+        <span>Platinum exchange</span>
+      </div>
+
+      <div class="panel">
+        <strong class="card-title">Rotation tabs</strong>
+        <p>Switch between arcanes and weapons sourced from WarframeStat.</p>
+        <div class="filters">
+          <button class="filter-btn active" data-market-tab="arcanes">Arcanes</button>
+          <button class="filter-btn" data-market-tab="weapons">Weapons</button>
+        </div>
+      </div>
+
+      <div class="market-grid" data-market-panel="arcanes" style="margin-top: 2rem;"></div>
+      <div class="market-grid" data-market-panel="weapons" style="margin-top: 2rem; display: none;"></div>
+    </main>
+
+    <footer class="app-footer">
+      <div class="container" style="display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;">
+        <div>Orokin Archives. Fan UI inspired by Warframe.</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="warframes.html">Warframes</a>
+          <a href="arsenal.html">Arsenal</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
